@@ -2,7 +2,7 @@
 
 ### Project Manager | Data Engineer | AI Voice Agent Developer
 
-I'm a technology professional with **3+ years of industry experience** across data engineering, technical project delivery, business analysis, cloud technologies, and AI automation.
+I'm a technology professional with  **industry experience** across data engineering, technical project delivery, business analysis, cloud technologies, and AI automation.
 
 I enjoy building practical technology solutions — from scalable ETL pipelines and cloud-based data platforms to AI-powered voice agents and automated business workflows.
 
